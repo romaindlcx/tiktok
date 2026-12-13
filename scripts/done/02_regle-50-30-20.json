@@ -1,0 +1,73 @@
+{
+ "id": "regle-50-30-20",
+ "sujet": "Règle 50/30/20",
+ "hook": "Avec 1 500 € par mois, voilà comment ne plus finir dans le rouge.",
+ "legende": "La règle 50/30/20 pour ne plus finir dans le rouge 💸 #budget",
+ "hashtags": [
+  "budget",
+  "argent",
+  "epargne",
+  "conseilargent"
+ ],
+ "voix": "fr-FR-HenriNeural",
+ "scenes": [
+  {
+   "texte": "Avec 1 500 € par mois voilà comment ne plus finir dans le rouge",
+   "accent": [
+    "1",
+    "500",
+    "€",
+    "rouge"
+   ]
+  },
+  {
+   "texte": "La règle 50 30 20",
+   "accent": [
+    "50",
+    "30",
+    "20"
+   ]
+  },
+  {
+   "texte": "50 % pour les besoins : 750 €",
+   "accent": [
+    "750",
+    "€"
+   ]
+  },
+  {
+   "texte": "Loyer courses transport factures",
+   "accent": []
+  },
+  {
+   "texte": "30 % pour les envies : 450 €",
+   "accent": [
+    "450",
+    "€"
+   ]
+  },
+  {
+   "texte": "Sorties shopping restos",
+   "accent": []
+  },
+  {
+   "texte": "20 % pour toi plus tard : 300 €",
+   "accent": [
+    "300",
+    "€"
+   ]
+  },
+  {
+   "texte": "Virement automatique le jour de la paie",
+   "accent": [
+    "automatique"
+   ]
+  },
+  {
+   "texte": "Tu mets combien de côté chaque mois ?",
+   "accent": [
+    "combien"
+   ]
+  }
+ ]
+}

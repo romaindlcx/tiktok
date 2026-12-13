@@ -1,0 +1,26 @@
+{
+ "format": "notes",
+ "id": "budget-notes-1800",
+ "sujet": "Budget réel 1800€ (notes)",
+ "hook": "Mon budget avec 1 800 € par mois",
+ "legende": "Mon budget réel avec 1 800 €/mois. Tu fais comment toi ? #budget",
+ "hashtags": [
+  "budget",
+  "argent",
+  "epargne",
+  "financespersonnelles"
+ ],
+ "titre": "Budget 1 800 € / mois",
+ "lignes": [
+  "Loyer : 650 €",
+  "Courses : 280 €",
+  "Transport : 75 €",
+  "Factures + forfait : 110 €",
+  "Abonnements : 25 €",
+  "Sorties : 200 €",
+  "Imprévus : 100 €",
+  "Épargne auto : 360 €",
+  "= 1 800 €",
+  "Reste à la fin du mois : 0 € (et c'est voulu)"
+ ]
+}

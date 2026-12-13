@@ -1,0 +1,71 @@
+{
+ "id": "5-abonnements",
+ "sujet": "Abonnements oubliés",
+ "hook": "Tu perds sûrement 40 € par mois sans le savoir.",
+ "legende": "Tu perds 40 €/mois sans le savoir 😳 Vérifie tes abonnements",
+ "hashtags": [
+  "argent",
+  "budget",
+  "economiser",
+  "financespersonnelles"
+ ],
+ "voix": "fr-FR-HenriNeural",
+ "scenes": [
+  {
+   "texte": "Tu perds sûrement 40 € par mois sans le savoir",
+   "accent": [
+    "40",
+    "€"
+   ]
+  },
+  {
+   "texte": "Ouvre ton appli bancaire maintenant",
+   "accent": [
+    "maintenant"
+   ]
+  },
+  {
+   "texte": "Cherche le mot prélèvement",
+   "accent": [
+    "prélèvement"
+   ]
+  },
+  {
+   "texte": "Streaming que tu ne regardes plus",
+   "accent": [
+    "plus"
+   ]
+  },
+  {
+   "texte": "Appli sport jamais ouverte",
+   "accent": [
+    "jamais"
+   ]
+  },
+  {
+   "texte": "Option payante sur ton forfait",
+   "accent": [
+    "payante"
+   ]
+  },
+  {
+   "texte": "Assurance du téléphone en double",
+   "accent": [
+    "double"
+   ]
+  },
+  {
+   "texte": "40 € par mois c'est 480 € par an",
+   "accent": [
+    "480",
+    "€"
+   ]
+  },
+  {
+   "texte": "Tu en as trouvé combien ? Dis-le en commentaire",
+   "accent": [
+    "combien"
+   ]
+  }
+ ]
+}

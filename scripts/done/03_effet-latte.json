@@ -1,0 +1,76 @@
+{
+ "id": "effet-latte",
+ "sujet": "1 café = combien ?",
+ "hook": "Ton café à 3 € te coûte bien plus que tu crois.",
+ "legende": "Ton café à 3 € te coûte plus que tu crois ☕️ #argent",
+ "hashtags": [
+  "argent",
+  "epargne",
+  "economiser",
+  "finance"
+ ],
+ "voix": "fr-FR-HenriNeural",
+ "scenes": [
+  {
+   "texte": "Ton café à 3 € te coûte bien plus que tu crois",
+   "accent": [
+    "3",
+    "€"
+   ]
+  },
+  {
+   "texte": "3 € par jour de travail",
+   "accent": [
+    "3",
+    "€"
+   ]
+  },
+  {
+   "texte": "C'est 60 € par mois",
+   "accent": [
+    "60",
+    "€"
+   ]
+  },
+  {
+   "texte": "720 € par an",
+   "accent": [
+    "720",
+    "€"
+   ]
+  },
+  {
+   "texte": "Sur 10 ans placé à 3 %",
+   "accent": [
+    "10",
+    "ans"
+   ]
+  },
+  {
+   "texte": "Plus de 8 000 €",
+   "accent": [
+    "8",
+    "000",
+    "€"
+   ]
+  },
+  {
+   "texte": "Le but n'est pas d'arrêter le café",
+   "accent": [
+    "pas"
+   ]
+  },
+  {
+   "texte": "Mais de savoir où part ton argent",
+   "accent": [
+    "argent"
+   ]
+  },
+  {
+   "texte": "Quelle petite dépense te coûte le plus ?",
+   "accent": [
+    "plus"
+   ]
+  }
+ ]
+}

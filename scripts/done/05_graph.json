@@ -1,0 +1,32 @@
+{
+ "format": "graph",
+ "id": "graph-100e-30ans",
+ "sujet": "100€/mois pendant 30 ans",
+ "hook": "100 € par mois pendant 30 ans",
+ "legende": "100 €/mois pendant 30 ans : livret vs placement long terme. Lequel tu choisis ? #investir",
+ "hashtags": [
+  "argent",
+  "investir",
+  "epargne",
+  "interetscomposes"
+ ],
+ "titre": "100 € par mois\npendant 30 ans",
+ "mensuel": 100,
+ "annees": 30,
+ "duree": 11,
+ "series": [
+  {
+   "nom": "Sous le matelas",
+   "taux": 0
+  },
+  {
+   "nom": "Livret à 3 %",
+   "taux": 3
+  },
+  {
+   "nom": "Placement à 7 %",
+   "taux": 7
+  }
+ ],
+ "mention": "Illustration, rendements non garantis"
+}
